@@ -1,0 +1,4 @@
+staticSites:
+  - name: wallace-ai-dashboard
+    buildCommand: npm install && npm run build
+    publishPath: dist
