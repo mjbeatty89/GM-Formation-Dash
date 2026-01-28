@@ -1,6 +1,58 @@
 import React from 'react';
 
 const Studies = () => {
+  const studies = [
+    {
+      id: '402-A',
+      subtitle: 'Standard',
+      status: 'Active',
+      trendPath: 'M0 28L10 20L20 24L30 10L40 16L50 4L64 12',
+      trendColor: 'text-accent-cyan',
+    },
+    {
+      id: '99-B',
+      subtitle: 'High-Vis',
+      status: 'On Hold',
+      trendPath: 'M0 16L12 16L24 16L36 16L48 16L64 16',
+      trendColor: 'text-gray-500',
+      trendStrokeDash: '4 4',
+    },
+    {
+      id: '105-C',
+      subtitle: 'Legacy',
+      status: 'Complete',
+      trendPath: 'M0 24L15 24L30 14L45 18L64 6',
+      trendColor: 'text-emerald-500',
+    },
+    {
+      id: '220-X',
+      subtitle: 'Exp-V2',
+      status: 'Active',
+      trendPath: 'M0 20L10 24L25 15L40 20L64 5',
+      trendColor: 'text-accent-cyan',
+    },
+    {
+      id: '310-Z',
+      subtitle: 'Gen-3',
+      status: 'Active',
+      trendPath: 'M0 28L15 26L30 18L45 22L64 10',
+      trendColor: 'text-accent-cyan',
+    },
+    {
+      id: '450-D',
+      subtitle: 'Experimental',
+      status: 'Active',
+      trendPath: 'M0 15L15 12L30 20L45 15L64 8',
+      trendColor: 'text-accent-cyan',
+    },
+  ];
+
+  const statusStyles = {
+    Active: 'bg-primary/20 text-blue-400 border border-primary/20',
+    'On Hold': 'bg-accent-warning/20 text-amber-400 border border-accent-warning/20',
+    Complete: 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/20',
+  };
+
   return (
     <div className="flex flex-col gap-3 flex-1">
       <div className="flex items-center justify-between px-1">
@@ -18,114 +70,42 @@ const Studies = () => {
               </tr>
             </thead>
             <tbody className="divide-y divide-[#2a3449]">
-              <tr className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
-                <td className="px-4 py-3">
-                  <div className="flex flex-col">
-                    <span className="text-white font-medium text-sm">402-A</span>
-                    <span className="text-[#586580] text-xs">Standard</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3">
-                  <span className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary/20 text-blue-400 border border-primary/20">
-                    Active
-                  </span>
-                </td>
-                <td className="px-4 py-3 text-right">
-                  <svg className="w-16 h-8 inline-block text-accent-cyan" fill="none" viewBox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 28L10 20L20 24L30 10L40 16L50 4L64 12" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
-                  </svg>
-                </td>
-              </tr>
-              <tr className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
-                <td className="px-4 py-3">
-                  <div className="flex flex-col">
-                    <span className="text-white font-medium text-sm">99-B</span>
-                    <span className="text-[#586580] text-xs">High-Vis</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3">
-                  <span className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-accent-warning/20 text-amber-400 border border-accent-warning/20">
-                    On Hold
-                  </span>
-                </td>
-                <td className="px-4 py-3 text-right">
-                  <svg className="w-16 h-8 inline-block text-gray-500" fill="none" viewBox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 16L12 16L24 16L36 16L48 16L64 16" stroke="currentColor" strokeDasharray="4 4" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
-                  </svg>
-                </td>
-              </tr>
-              <tr className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
-                <td className="px-4 py-3">
-                  <div className="flex flex-col">
-                    <span className="text-white font-medium text-sm">105-C</span>
-                    <span className="text-[#586580] text-xs">Legacy</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3">
-                  <span className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-emerald-500/20 text-emerald-400 border border-emerald-500/20">
-                    Complete
-                  </span>
-                </td>
-                <td className="px-4 py-3 text-right">
-                  <svg className="w-16 h-8 inline-block text-emerald-500" fill="none" viewBox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 24L15 24L30 14L45 18L64 6" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
-                  </svg>
-                </td>
-              </tr>
-              <tr className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
-                <td className="px-4 py-3">
-                  <div className="flex flex-col">
-                    <span className="text-white font-medium text-sm">220-X</span>
-                    <span className="text-[#586580] text-xs">Exp-V2</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3">
-                  <span className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary/20 text-blue-400 border border-primary/20">
-                    Active
-                  </span>
-                </td>
-                <td className="px-4 py-3 text-right">
-                  <svg className="w-16 h-8 inline-block text-accent-cyan" fill="none" viewBox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 20L10 24L25 15L40 20L64 5" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
-                  </svg>
-                </td>
-              </tr>
-              <tr className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
-                <td className="px-4 py-3">
-                  <div className="flex flex-col">
-                    <span className="text-white font-medium text-sm">310-Z</span>
-                    <span className="text-[#586580] text-xs">Gen-3</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3">
-                  <span className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary/20 text-blue-400 border border-primary/20">
-                    Active
-                  </span>
-                </td>
-                <td className="px-4 py-3 text-right">
-                  <svg className="w-16 h-8 inline-block text-accent-cyan" fill="none" viewBox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 28L15 26L30 18L45 22L64 10" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
-                  </svg>
-                </td>
-              </tr>
-              <tr className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
-                <td className="px-4 py-3">
-                  <div className="flex flex-col">
-                    <span className="text-white font-medium text-sm">450-D</span>
-                    <span className="text-[#586580] text-xs">Experimental</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3">
-                  <span className="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary/20 text-blue-400 border border-primary/20">
-                    Active
-                  </span>
-                </td>
-                <td className="px-4 py-3 text-right">
-                  <svg className="w-16 h-8 inline-block text-accent-cyan" fill="none" viewBox="0 0 64 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 15L15 12L30 20L45 15L64 8" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"></path>
-                  </svg>
-                </td>
-              </tr>
+              {studies.map((study) => (
+                <tr key={study.id} className="hover:bg-[#2a3449]/30 transition-colors group cursor-pointer">
+                  <td className="px-4 py-3">
+                    <div className="flex flex-col">
+                      <span className="text-white font-medium text-sm">{study.id}</span>
+                      <span className="text-[#586580] text-xs">{study.subtitle}</span>
+                    </div>
+                  </td>
+                  <td className="px-4 py-3">
+                    <span
+                      className={`inline-flex items-center px-2 py-1 rounded text-xs font-medium ${
+                        statusStyles[study.status]
+                      }`}
+                    >
+                      {study.status}
+                    </span>
+                  </td>
+                  <td className="px-4 py-3 text-right">
+                    <svg
+                      className={`w-16 h-8 inline-block ${study.trendColor}`}
+                      fill="none"
+                      viewBox="0 0 64 32"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d={study.trendPath}
+                        stroke="currentColor"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2"
+                        strokeDasharray={study.trendStrokeDash}
+                      ></path>
+                    </svg>
+                  </td>
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>
