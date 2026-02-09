@@ -1,6 +1,33 @@
 import React, { useState } from 'react';
 import Modal from './Modal';
 
+const getTypeStyles = (type) => {
+  switch (type) {
+    case 'danger':
+      return {
+        bar: 'bg-accent-danger shadow-[0_0_8px_rgba(239,68,68,0.5)]',
+        badgeText: 'text-accent-danger',
+        badgeBg: 'bg-accent-danger/10 border-accent-danger/20',
+        hoverBorder: 'hover:border-accent-danger/40'
+      };
+    case 'warning':
+      return {
+        bar: 'bg-accent-warning',
+        badgeText: 'text-accent-warning',
+        badgeBg: 'bg-accent-warning/10 border-accent-warning/20',
+        hoverBorder: 'hover:border-accent-warning/40'
+      };
+    case 'primary':
+    default:
+      return {
+        bar: 'bg-primary',
+        badgeText: 'text-primary',
+        badgeBg: 'bg-primary/10 border-primary/20',
+        hoverBorder: 'hover:border-primary/40'
+      };
+  }
+};
+
 const Agenda = () => {
   const [items, setItems] = useState([
     {
@@ -37,33 +64,6 @@ const Agenda = () => {
     status: 'Normal',
     type: 'primary'
   });
-
-  const getTypeStyles = (type) => {
-    switch (type) {
-      case 'danger':
-        return {
-          bar: 'bg-accent-danger shadow-[0_0_8px_rgba(239,68,68,0.5)]',
-          badgeText: 'text-accent-danger',
-          badgeBg: 'bg-accent-danger/10 border-accent-danger/20',
-          hoverBorder: 'hover:border-accent-danger/40'
-        };
-      case 'warning':
-        return {
-          bar: 'bg-accent-warning',
-          badgeText: 'text-accent-warning',
-          badgeBg: 'bg-accent-warning/10 border-accent-warning/20',
-          hoverBorder: 'hover:border-accent-warning/40'
-        };
-      case 'primary':
-      default:
-        return {
-          bar: 'bg-primary',
-          badgeText: 'text-primary',
-          badgeBg: 'bg-primary/10 border-primary/20',
-          hoverBorder: 'hover:border-primary/40'
-        };
-    }
-  };
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
